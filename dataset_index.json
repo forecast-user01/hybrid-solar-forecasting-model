@@ -1,0 +1,304 @@
+{
+  "datasets": [
+    {
+      "site": "Anchorage",
+      "lat": 61.2181,
+      "lon": -149.9003,
+      "timezone": "UTC",
+      "rows": 2184,
+      "start": "2024-01-01 00:00:00+00:00",
+      "end": "2024-03-31 23:00:00+00:00",
+      "file": "Anchorage.csv"
+    },
+    {
+      "site": "Tromso",
+      "lat": 69.6492,
+      "lon": 18.9553,
+      "timezone": "UTC",
+      "rows": 2184,
+      "start": "2024-01-01 00:00:00+00:00",
+      "end": "2024-03-31 23:00:00+00:00",
+      "file": "Tromso.csv"
+    },
+    {
+      "site": "Reykjavik",
+      "lat": 64.1466,
+      "lon": -21.9426,
+      "timezone": "UTC",
+      "rows": 2184,
+      "start": "2024-01-01 00:00:00+00:00",
+      "end": "2024-03-31 23:00:00+00:00",
+      "file": "Reykjavik.csv"
+    },
+    {
+      "site": "London",
+      "lat": 51.5074,
+      "lon": -0.1278,
+      "timezone": "UTC",
+      "rows": 2184,
+      "start": "2024-01-01 00:00:00+00:00",
+      "end": "2024-03-31 23:00:00+00:00",
+      "file": "London.csv"
+    },
+    {
+      "site": "Berlin",
+      "lat": 52.52,
+      "lon": 13.405,
+      "timezone": "UTC",
+      "rows": 2184,
+      "start": "2024-01-01 00:00:00+00:00",
+      "end": "2024-03-31 23:00:00+00:00",
+      "file": "Berlin.csv"
+    },
+    {
+      "site": "Madrid",
+      "lat": 40.4168,
+      "lon": -3.7038,
+      "timezone": "UTC",
+      "rows": 2184,
+      "start": "2024-01-01 00:00:00+00:00",
+      "end": "2024-03-31 23:00:00+00:00",
+      "file": "Madrid.csv"
+    },
+    {
+      "site": "Athens",
+      "lat": 37.9838,
+      "lon": 23.7275,
+      "timezone": "UTC",
+      "rows": 2184,
+      "start": "2024-01-01 00:00:00+00:00",
+      "end": "2024-03-31 23:00:00+00:00",
+      "file": "Athens.csv"
+    },
+    {
+      "site": "Cairo",
+      "lat": 30.0444,
+      "lon": 31.2357,
+      "timezone": "UTC",
+      "rows": 2184,
+      "start": "2024-01-01 00:00:00+00:00",
+      "end": "2024-03-31 23:00:00+00:00",
+      "file": "Cairo.csv"
+    },
+    {
+      "site": "Aswan",
+      "lat": 24.0889,
+      "lon": 32.8998,
+      "timezone": "UTC",
+      "rows": 2184,
+      "start": "2024-01-01 00:00:00+00:00",
+      "end": "2024-03-31 23:00:00+00:00",
+      "file": "Aswan.csv"
+    },
+    {
+      "site": "Riyadh",
+      "lat": 24.7136,
+      "lon": 46.6753,
+      "timezone": "UTC",
+      "rows": 2184,
+      "start": "2024-01-01 00:00:00+00:00",
+      "end": "2024-03-31 23:00:00+00:00",
+      "file": "Riyadh.csv"
+    },
+    {
+      "site": "Dubai",
+      "lat": 25.2048,
+      "lon": 55.2708,
+      "timezone": "UTC",
+      "rows": 2184,
+      "start": "2024-01-01 00:00:00+00:00",
+      "end": "2024-03-31 23:00:00+00:00",
+      "file": "Dubai.csv"
+    },
+    {
+      "site": "Nairobi",
+      "lat": -1.2864,
+      "lon": 36.8172,
+      "timezone": "UTC",
+      "rows": 2184,
+      "start": "2024-01-01 00:00:00+00:00",
+      "end": "2024-03-31 23:00:00+00:00",
+      "file": "Nairobi.csv"
+    },
+    {
+      "site": "Johannesburg",
+      "lat": -26.2041,
+      "lon": 28.0473,
+      "timezone": "UTC",
+      "rows": 2184,
+      "start": "2024-01-01 00:00:00+00:00",
+      "end": "2024-03-31 23:00:00+00:00",
+      "file": "Johannesburg.csv"
+    },
+    {
+      "site": "Lagos",
+      "lat": 6.5244,
+      "lon": 3.3792,
+      "timezone": "UTC",
+      "rows": 2184,
+      "start": "2024-01-01 00:00:00+00:00",
+      "end": "2024-03-31 23:00:00+00:00",
+      "file": "Lagos.csv"
+    },
+    {
+      "site": "Delhi",
+      "lat": 28.6139,
+      "lon": 77.209,
+      "timezone": "UTC",
+      "rows": 2184,
+      "start": "2024-01-01 00:00:00+00:00",
+      "end": "2024-03-31 23:00:00+00:00",
+      "file": "Delhi.csv"
+    },
+    {
+      "site": "Bangkok",
+      "lat": 13.7563,
+      "lon": 100.5018,
+      "timezone": "UTC",
+      "rows": 2184,
+      "start": "2024-01-01 00:00:00+00:00",
+      "end": "2024-03-31 23:00:00+00:00",
+      "file": "Bangkok.csv"
+    },
+    {
+      "site": "Singapore",
+      "lat": 1.3521,
+      "lon": 103.8198,
+      "timezone": "UTC",
+      "rows": 2184,
+      "start": "2024-01-01 00:00:00+00:00",
+      "end": "2024-03-31 23:00:00+00:00",
+      "file": "Singapore.csv"
+    },
+    {
+      "site": "Tokyo",
+      "lat": 35.6762,
+      "lon": 139.6503,
+      "timezone": "UTC",
+      "rows": 2184,
+      "start": "2024-01-01 00:00:00+00:00",
+      "end": "2024-03-31 23:00:00+00:00",
+      "file": "Tokyo.csv"
+    },
+    {
+      "site": "Seoul",
+      "lat": 37.5665,
+      "lon": 126.978,
+      "timezone": "UTC",
+      "rows": 2184,
+      "start": "2024-01-01 00:00:00+00:00",
+      "end": "2024-03-31 23:00:00+00:00",
+      "file": "Seoul.csv"
+    },
+    {
+      "site": "Sydney",
+      "lat": -33.8688,
+      "lon": 151.2093,
+      "timezone": "UTC",
+      "rows": 2184,
+      "start": "2024-01-01 00:00:00+00:00",
+      "end": "2024-03-31 23:00:00+00:00",
+      "file": "Sydney.csv"
+    },
+    {
+      "site": "Darwin",
+      "lat": -12.4634,
+      "lon": 130.8456,
+      "timezone": "UTC",
+      "rows": 2184,
+      "start": "2024-01-01 00:00:00+00:00",
+      "end": "2024-03-31 23:00:00+00:00",
+      "file": "Darwin.csv"
+    },
+    {
+      "site": "Honolulu",
+      "lat": 21.3069,
+      "lon": -157.8583,
+      "timezone": "UTC",
+      "rows": 2184,
+      "start": "2024-01-01 00:00:00+00:00",
+      "end": "2024-03-31 23:00:00+00:00",
+      "file": "Honolulu.csv"
+    },
+    {
+      "site": "San Pedro de Atacama",
+      "lat": -22.911,
+      "lon": -68.2039,
+      "timezone": "UTC",
+      "rows": 2184,
+      "start": "2024-01-01 00:00:00+00:00",
+      "end": "2024-03-31 23:00:00+00:00",
+      "file": "San_Pedro_de_Atacama.csv"
+    },
+    {
+      "site": "Lima",
+      "lat": -12.0464,
+      "lon": -77.0428,
+      "timezone": "UTC",
+      "rows": 2184,
+      "start": "2024-01-01 00:00:00+00:00",
+      "end": "2024-03-31 23:00:00+00:00",
+      "file": "Lima.csv"
+    },
+    {
+      "site": "Phoenix",
+      "lat": 33.4484,
+      "lon": -112.074,
+      "timezone": "UTC",
+      "rows": 2184,
+      "start": "2024-01-01 00:00:00+00:00",
+      "end": "2024-03-31 23:00:00+00:00",
+      "file": "Phoenix.csv"
+    },
+    {
+      "site": "Miami",
+      "lat": 25.7617,
+      "lon": -80.1918,
+      "timezone": "UTC",
+      "rows": 2184,
+      "start": "2024-01-01 00:00:00+00:00",
+      "end": "2024-03-31 23:00:00+00:00",
+      "file": "Miami.csv"
+    },
+    {
+      "site": "Seattle",
+      "lat": 47.6062,
+      "lon": -122.3321,
+      "timezone": "UTC",
+      "rows": 2184,
+      "start": "2024-01-01 00:00:00+00:00",
+      "end": "2024-03-31 23:00:00+00:00",
+      "file": "Seattle.csv"
+    },
+    {
+      "site": "Toronto",
+      "lat": 43.6532,
+      "lon": -79.3832,
+      "timezone": "UTC",
+      "rows": 2184,
+      "start": "2024-01-01 00:00:00+00:00",
+      "end": "2024-03-31 23:00:00+00:00",
+      "file": "Toronto.csv"
+    },
+    {
+      "site": "Mexico City",
+      "lat": 19.4326,
+      "lon": -99.1332,
+      "timezone": "UTC",
+      "rows": 2184,
+      "start": "2024-01-01 00:00:00+00:00",
+      "end": "2024-03-31 23:00:00+00:00",
+      "file": "Mexico_City.csv"
+    },
+    {
+      "site": "Auckland",
+      "lat": -36.8485,
+      "lon": 174.7633,
+      "timezone": "UTC",
+      "rows": 2184,
+      "start": "2024-01-01 00:00:00+00:00",
+      "end": "2024-03-31 23:00:00+00:00",
+      "file": "Auckland.csv"
+    }
+  ]
+}
