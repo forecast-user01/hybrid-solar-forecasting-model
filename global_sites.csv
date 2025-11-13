@@ -1,0 +1,31 @@
+site,lat,lon,country,climate
+Anchorage,61.2181,-149.9003,USA,Subarctic
+Tromso,69.6492,18.9553,Norway,Polar/Subarctic
+Reykjavik,64.1466,-21.9426,Iceland,Subpolar Oceanic
+London,51.5074,-0.1278,UK,Marine
+Berlin,52.5200,13.4050,Germany,Temperate Continental
+Madrid,40.4168,-3.7038,Spain,Mediterranean
+Athens,37.9838,23.7275,Greece,Mediterranean
+Cairo,30.0444,31.2357,Egypt,Hot Desert
+Aswan,24.0889,32.8998,Egypt,Hot Desert (extreme)
+Riyadh,24.7136,46.6753,Saudi Arabia,Hot Desert
+Dubai,25.2048,55.2708,UAE,Hot Desert/Coastal
+Nairobi,-1.2864,36.8172,Kenya,Tropical Highland
+Johannesburg,-26.2041,28.0473,South Africa,Subtropical Highland
+Lagos,6.5244,3.3792,Nigeria,Tropical Monsoon
+Delhi,28.6139,77.2090,India,Subtropical/Monsoon
+Bangkok,13.7563,100.5018,Thailand,Tropical Savanna
+Singapore,1.3521,103.8198,Singapore,Equatorial
+Tokyo,35.6762,139.6503,Japan,Humid Subtropical
+Seoul,37.5665,126.9780,South Korea,Humid Continental
+Sydney,-33.8688,151.2093,Australia,Temperate Oceanic
+Darwin,-12.4634,130.8456,Australia,Tropical Savanna
+Honolulu,21.3069,-157.8583,USA,Tropical Marine
+San Pedro de Atacama,-22.9110,-68.2039,Chile,Cold Desert (Atacama)
+Lima,-12.0464,-77.0428,Peru,Cold Desert/Coastal
+Phoenix,33.4484,-112.0740,USA,Hot Desert
+Miami,25.7617,-80.1918,USA,Tropical Monsoon
+Seattle,47.6062,-122.3321,USA,Marine West Coast
+Toronto,43.6532,-79.3832,Canada,Humid Continental
+Mexico City,19.4326,-99.1332,Mexico,Subtropical Highland
+Auckland,-36.8485,174.7633,New Zealand,Marine
